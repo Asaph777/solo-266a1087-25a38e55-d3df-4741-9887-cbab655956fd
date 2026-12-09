@@ -5,6 +5,7 @@ services:
     container_name: proof-inbox
     environment:
       INBOX_DIR: /data/inbox
+      ARCHIVE_DIR: /data/archive
       DB_PATH: /data/registry.db
     ports:
       - "8000:8000"
